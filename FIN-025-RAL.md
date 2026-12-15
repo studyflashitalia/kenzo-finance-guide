@@ -18,7 +18,7 @@ Applicati solo alla parte di reddito che supera ciascuna soglia 23% · 35% · 43
 
 ### I 3 Concetti Fondamentali
 
-Contributi INPS (~9,19%) Si calano per primi sulla RAL e sono interamente deducibili dall'imponibile IRPEF.
+Contributi INPS (~9,19%) Si calcolano per primi sulla RAL e sono interamente deducibili dall'imponibile IRPEF.
 
 Progressività a Scaglioni 23% fino a 28.000 €; 35% sulla sola quota tra 28.001 € e 50.000 €; 43% sulla sola quota oltre 50.000 €.
 
