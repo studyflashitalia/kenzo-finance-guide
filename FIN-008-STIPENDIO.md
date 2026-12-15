@@ -54,7 +54,7 @@ Variabili chiave e fraintendimenti
 
 ### Fattori Strutturali Da Conoscere
 
-Costanza della spesa locale -> Nelle grandi città le spese abitative possono superare il 50%: in tal caso le proporzioni si adattano (es. 60/25/15).
+Costo della vita locale Nelle grandi città le spese abitative possono superare il 50%: in tal caso le proporzioni si adattano (es. 60/25/15).
 
 Automazione temporale I trasferimenti automatici eseguiti nei primi giorni dopo l'accredito riducono l'attrito decisionale.
 
